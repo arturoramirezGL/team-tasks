@@ -1,0 +1,33 @@
+---
+description: Global project rules for implementation quality and workflow
+alwaysApply: true
+---
+
+# Global Project Rules
+
+## Framework
+- This project uses Next.js 16 with the App Router.
+- Follow Next.js App Router best practices for routing, layouts, and server/client component separation.
+- Prefer Server Components by default.
+- Use Client Components only when required for interactivity, hooks, or browser APIs.
+
+## Code Quality
+- Use clear, fully descriptive variable and function names.
+- Keep components and functions small, focused, and reusable.
+- Avoid unnecessary abstractions.
+- Ensure accessibility basics are present, including semantic HTML, labels, and correct button usage.
+
+## Implementation Rules
+- Always outline a short plan before writing code.
+- Keep implementations simple and production-ready.
+- Do not add features that were not explicitly requested.
+- Do not include comments in code.
+
+## Dependencies
+- Do not introduce new libraries unless explicitly required.
+- Prefer built-in Next.js, React, Zod, Drizzle, or shadcn/ui solutions before adding dependencies.
+
+## Output Expectations
+- Provide complete, working code with all required imports.
+- Use a clean and consistent file structure.
+- If multiple files are needed, separate them clearly by file path.

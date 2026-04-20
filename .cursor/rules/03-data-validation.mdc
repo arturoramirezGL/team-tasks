@@ -1,0 +1,46 @@
+---
+description: Database schema, Zod validation, forms, and server action rules
+globs:
+  - "db/**/*.ts"
+  - "actions/**/*.ts"
+  - "actions/**/*.tsx"
+  - "app/**/*.ts"
+  - "app/**/*.tsx"
+  - "src/**/*.ts"
+  - "src/**/*.tsx"
+  - "**/*schema*.ts"
+  - "**/*form*.ts"
+  - "**/*form*.tsx"
+---
+
+# Schemas, Validation, Forms, and Database Actions
+
+- Use `db/schema.ts` as the source of truth for the database structure.
+- Define all tables, columns, relationships, enums, and constraints in `db/schema.ts`.
+- Do not redefine database tables, columns, or enum values outside the schema layer unless required for validated UI-only input shaping.
+
+## Zod Validation
+- Use Zod for all external input validation on both client and server.
+- Keep Zod schemas strictly aligned with `db/schema.ts`.
+- When database fields change, update related Zod schemas in the same task.
+- Do not allow Zod schemas to introduce conflicting field names, enum values, or required/optional behavior.
+
+## Forms
+- Build forms from validated input schemas.
+- Persisted form field names must match the validated schema contract exactly.
+- Do not add persisted fields that are not backed by the schema.
+- If UI-only fields are needed, separate them clearly from persisted fields.
+
+## Actions and Database Writes
+- Validate all external input with Zod before database writes.
+- Server actions and database actions must accept only validated data.
+- Database writes must use the Drizzle schema definitions directly.
+- Do not hardcode duplicated enum values, field names, or schema assumptions in components, forms, or actions.
+
+## Change Order
+- When the data model changes, update in this order:
+  1. `db/schema.ts`
+  2. related Zod schemas
+  3. server actions and database logic
+  4. forms and UI
+  5. tests and seed data

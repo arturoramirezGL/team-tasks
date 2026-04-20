@@ -1,0 +1,57 @@
+import type { KanbanTask } from "@/components/kanban/types"
+
+export const kanbanTasks: KanbanTask[] = [
+  {
+    id: "1",
+    title: "Design review",
+    description: "Collect feedback on navigation patterns and spacing tokens.",
+    assigneeId: "rm-0",
+    status: "todo",
+    boardPosition: 0,
+    priority: "high",
+  },
+  {
+    id: "2",
+    title: "Write copy for onboarding",
+    description: "Shorten the welcome steps and align tone with the brand guide.",
+    assigneeId: "rm-1",
+    status: "todo",
+    boardPosition: 1,
+    priority: "medium",
+  },
+  {
+    id: "3",
+    title: "Wire up task filters",
+    description: "Support status and assignee filters on the main list view.",
+    assigneeId: "rm-2",
+    status: "inProgress",
+    boardPosition: 0,
+    priority: "high",
+  },
+  {
+    id: "4",
+    title: "Accessibility pass",
+    description: "Verify focus order, labels, and contrast on core flows.",
+    assigneeId: "rm-0",
+    status: "inProgress",
+    boardPosition: 1,
+    priority: "low",
+  },
+  {
+    id: "5",
+    title: "Release checklist",
+    description: "Confirm analytics events, error monitoring, and rollback plan.",
+    assigneeId: "unassigned",
+    status: "done",
+    boardPosition: 0,
+  },
+  {
+    id: "6",
+    title: "Document API contracts",
+    description: "Publish OpenAPI snippets for the tasks and comments endpoints.",
+    assigneeId: "rm-1",
+    status: "done",
+    boardPosition: 1,
+    priority: "medium",
+  },
+]

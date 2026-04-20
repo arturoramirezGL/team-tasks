@@ -1,0 +1,21 @@
+---
+description: UI component and styling rules
+globs:
+  - "app/**/*.tsx"
+  - "components/**/*.tsx"
+  - "src/**/*.tsx"
+---
+
+# UI and Styling Rules
+
+## Styling
+- Use Tailwind CSS for all styling.
+- Do not create custom CSS files unless absolutely necessary.
+- Prefer utility classes over inline styles.
+- Keep styling consistent, minimal, and composable.
+
+## UI Components
+- Use shadcn/ui components whenever possible.
+- Do not recreate components that already exist in shadcn/ui.
+- If a required component does not exist in shadcn/ui, build it using the same patterns and conventions.
+- Extend shadcn/ui components instead of modifying their core implementation.

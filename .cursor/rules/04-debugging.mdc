@@ -1,0 +1,12 @@
+---
+description: Structured debugging behavior for runtime issues
+alwaysApply: false
+---
+
+When debugging:
+- do not jump to a single cause too early
+- list multiple plausible causes
+- rank causes by evidence from the error, code, and recent changes
+- prefer the smallest safe fix first
+- explain how to verify the fix
+- clearly state assumptions and uncertainty

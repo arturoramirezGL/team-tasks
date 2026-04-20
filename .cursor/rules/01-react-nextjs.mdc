@@ -1,0 +1,24 @@
+---
+description: React and Next.js component rules
+globs:
+  - "app/**/*.ts"
+  - "app/**/*.tsx"
+  - "components/**/*.ts"
+  - "components/**/*.tsx"
+  - "src/**/*.ts"
+  - "src/**/*.tsx"
+---
+
+# React and Next.js Rules
+
+## React Imports
+- Always use named imports from "react".
+- Do not use default or namespace React imports.
+- Do not use the `React.` namespace anywhere in the codebase.
+- Import only the React members that are used.
+
+## Component Rules
+- Prefer Server Components by default.
+- Add `"use client"` only when required.
+- Do not use `React.FC`.
+- Reference imported React members directly, such as `useEffect`, `useState`, and `ReactNode`.
