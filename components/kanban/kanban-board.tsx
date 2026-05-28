@@ -561,7 +561,7 @@ export function KanbanBoard({ columns, initialTasks }: KanbanBoardProps) {
                   {addColumnError}
                 </p>
               ) : null}
-              <DialogFooter className="gap-2 sm:gap-0">
+              <DialogFooter className="gap-2">
                 <DialogClose
                   render={<Button variant="outline" type="button" />}
                 >
@@ -609,7 +609,7 @@ export function KanbanBoard({ columns, initialTasks }: KanbanBoardProps) {
                   {editColumnError}
                 </p>
               ) : null}
-              <DialogFooter className="gap-2 sm:gap-0">
+              <DialogFooter className="gap-2">
                 <DialogClose
                   render={<Button variant="outline" type="button" />}
                 >
@@ -643,7 +643,7 @@ export function KanbanBoard({ columns, initialTasks }: KanbanBoardProps) {
                     intend to delete them.
                   </DialogDescription>
                 </DialogHeader>
-                <DialogFooter className="gap-2 sm:gap-0">
+                <DialogFooter className="gap-2">
                   <DialogClose
                     render={<Button variant="outline" type="button" />}
                   >
@@ -685,7 +685,7 @@ export function KanbanBoard({ columns, initialTasks }: KanbanBoardProps) {
                       {deleteColumnError}
                     </p>
                   ) : null}
-                  <DialogFooter className="gap-2 sm:gap-0">
+                  <DialogFooter className="gap-2">
                     {tasksInDeleteColumnCount > 0 ? (
                       <Button
                         type="button"
