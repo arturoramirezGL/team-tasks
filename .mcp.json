@@ -1,0 +1,14 @@
+{
+    "mcpServers": {
+      "jira-triage": {
+        "command": "uv",
+        "args": [
+          "run",
+          "--project",
+          "/Users/arturo.ramirez/Documents/projects/training/jira-triage-mcp",
+          "python",
+          "/Users/arturo.ramirez/Documents/projects/training/jira-triage-mcp/server.py"
+        ]
+      }
+    }
+  }
